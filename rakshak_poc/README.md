@@ -25,7 +25,8 @@ The initial build supports synthetic alert generation, human review, nearest-ava
 Add the final demo video and pitch deck links here before submission.
 
 ## 8. Team
-Quantum Coders. Add each member's name and contribution before submission.
+Team - Quantum Coder
+Krish Gupta — Solo Developer: End-to-end prototype development, including the Streamlit dashboard, YOLO workflow integration, evidence gallery, review history, and system UI.
 
 ## Safety and scope
 This is a hackathon demonstration only. It does not contact 108/112, dispatch real vehicles, or provide emergency response instructions. In a real emergency, contact the appropriate local emergency service.
