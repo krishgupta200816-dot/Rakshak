@@ -165,7 +165,7 @@ Developed for the IIT Madras Road Safety Hackathon.
 ## System Architecture
 <img width="1604" height="2938" alt="mermaid-diagram" src="https://github.com/user-attachments/assets/68815046-79e8-4f17-bff5-dff9e399d424" />
 
-
+Current prototype limitation: YOLOv8 performs road-user object detection, not crash classification. Incident generation and ambulance recommendations are simulated. No real emergency dispatch is performed.
 ---
 
 *RAKSHAK explores how AI-assisted monitoring and human decision-making could contribute to faster emergency response.*
