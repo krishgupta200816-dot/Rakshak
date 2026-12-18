@@ -162,6 +162,10 @@ RAKSHAK is a hackathon proof of concept, not a production emergency dispatch sys
 
 Developed for the IIT Madras Road Safety Hackathon.
 
+## System Architecture
+<img width="1604" height="2938" alt="mermaid-diagram" src="https://github.com/user-attachments/assets/68815046-79e8-4f17-bff5-dff9e399d424" />
+
+
 ---
 
 *RAKSHAK explores how AI-assisted monitoring and human decision-making could contribute to faster emergency response.*
