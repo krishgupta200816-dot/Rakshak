@@ -1,0 +1,5 @@
+ambulance_id,latitude,longitude,status
+AMB-101,26.9124,75.7873,Available
+AMB-102,26.8467,75.8050,Available
+AMB-103,26.8850,75.6500,Busy
+AMB-104,26.9200,75.8200,Available

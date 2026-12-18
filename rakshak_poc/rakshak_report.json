@@ -1,0 +1,1258 @@
+{
+    "project": "RAKSHAK",
+    "analysis_type": "YOLO_OBJECT_DETECTION",
+    "incident_id": "RAKSHAK-001",
+    "video_file": "test_video.avi",
+    "frames_analyzed": 30,
+    "total_detections": 229,
+    "detections": [
+        {
+            "frame": 0,
+            "object": "person",
+            "confidence": 0.837
+        },
+        {
+            "frame": 0,
+            "object": "person",
+            "confidence": 0.832
+        },
+        {
+            "frame": 0,
+            "object": "person",
+            "confidence": 0.812
+        },
+        {
+            "frame": 0,
+            "object": "truck",
+            "confidence": 0.697
+        },
+        {
+            "frame": 0,
+            "object": "car",
+            "confidence": 0.64
+        },
+        {
+            "frame": 15,
+            "object": "person",
+            "confidence": 0.878
+        },
+        {
+            "frame": 15,
+            "object": "person",
+            "confidence": 0.818
+        },
+        {
+            "frame": 15,
+            "object": "person",
+            "confidence": 0.75
+        },
+        {
+            "frame": 15,
+            "object": "person",
+            "confidence": 0.745
+        },
+        {
+            "frame": 15,
+            "object": "car",
+            "confidence": 0.684
+        },
+        {
+            "frame": 15,
+            "object": "truck",
+            "confidence": 0.68
+        },
+        {
+            "frame": 15,
+            "object": "person",
+            "confidence": 0.36
+        },
+        {
+            "frame": 30,
+            "object": "person",
+            "confidence": 0.874
+        },
+        {
+            "frame": 30,
+            "object": "person",
+            "confidence": 0.78
+        },
+        {
+            "frame": 30,
+            "object": "person",
+            "confidence": 0.771
+        },
+        {
+            "frame": 30,
+            "object": "car",
+            "confidence": 0.687
+        },
+        {
+            "frame": 30,
+            "object": "truck",
+            "confidence": 0.677
+        },
+        {
+            "frame": 45,
+            "object": "person",
+            "confidence": 0.843
+        },
+        {
+            "frame": 45,
+            "object": "person",
+            "confidence": 0.833
+        },
+        {
+            "frame": 45,
+            "object": "person",
+            "confidence": 0.808
+        },
+        {
+            "frame": 45,
+            "object": "person",
+            "confidence": 0.794
+        },
+        {
+            "frame": 45,
+            "object": "person",
+            "confidence": 0.705
+        },
+        {
+            "frame": 45,
+            "object": "car",
+            "confidence": 0.676
+        },
+        {
+            "frame": 45,
+            "object": "truck",
+            "confidence": 0.642
+        },
+        {
+            "frame": 60,
+            "object": "person",
+            "confidence": 0.873
+        },
+        {
+            "frame": 60,
+            "object": "person",
+            "confidence": 0.855
+        },
+        {
+            "frame": 60,
+            "object": "person",
+            "confidence": 0.804
+        },
+        {
+            "frame": 60,
+            "object": "person",
+            "confidence": 0.697
+        },
+        {
+            "frame": 60,
+            "object": "person",
+            "confidence": 0.691
+        },
+        {
+            "frame": 60,
+            "object": "truck",
+            "confidence": 0.679
+        },
+        {
+            "frame": 60,
+            "object": "car",
+            "confidence": 0.679
+        },
+        {
+            "frame": 60,
+            "object": "person",
+            "confidence": 0.57
+        },
+        {
+            "frame": 75,
+            "object": "person",
+            "confidence": 0.838
+        },
+        {
+            "frame": 75,
+            "object": "person",
+            "confidence": 0.811
+        },
+        {
+            "frame": 75,
+            "object": "person",
+            "confidence": 0.808
+        },
+        {
+            "frame": 75,
+            "object": "person",
+            "confidence": 0.794
+        },
+        {
+            "frame": 75,
+            "object": "person",
+            "confidence": 0.773
+        },
+        {
+            "frame": 75,
+            "object": "car",
+            "confidence": 0.68
+        },
+        {
+            "frame": 75,
+            "object": "truck",
+            "confidence": 0.665
+        },
+        {
+            "frame": 90,
+            "object": "person",
+            "confidence": 0.869
+        },
+        {
+            "frame": 90,
+            "object": "person",
+            "confidence": 0.851
+        },
+        {
+            "frame": 90,
+            "object": "person",
+            "confidence": 0.818
+        },
+        {
+            "frame": 90,
+            "object": "person",
+            "confidence": 0.781
+        },
+        {
+            "frame": 90,
+            "object": "person",
+            "confidence": 0.758
+        },
+        {
+            "frame": 90,
+            "object": "car",
+            "confidence": 0.692
+        },
+        {
+            "frame": 90,
+            "object": "truck",
+            "confidence": 0.663
+        },
+        {
+            "frame": 90,
+            "object": "person",
+            "confidence": 0.633
+        },
+        {
+            "frame": 105,
+            "object": "person",
+            "confidence": 0.849
+        },
+        {
+            "frame": 105,
+            "object": "person",
+            "confidence": 0.812
+        },
+        {
+            "frame": 105,
+            "object": "person",
+            "confidence": 0.793
+        },
+        {
+            "frame": 105,
+            "object": "car",
+            "confidence": 0.682
+        },
+        {
+            "frame": 105,
+            "object": "person",
+            "confidence": 0.663
+        },
+        {
+            "frame": 105,
+            "object": "truck",
+            "confidence": 0.662
+        },
+        {
+            "frame": 105,
+            "object": "person",
+            "confidence": 0.623
+        },
+        {
+            "frame": 105,
+            "object": "person",
+            "confidence": 0.427
+        },
+        {
+            "frame": 120,
+            "object": "person",
+            "confidence": 0.811
+        },
+        {
+            "frame": 120,
+            "object": "person",
+            "confidence": 0.809
+        },
+        {
+            "frame": 120,
+            "object": "person",
+            "confidence": 0.778
+        },
+        {
+            "frame": 120,
+            "object": "person",
+            "confidence": 0.757
+        },
+        {
+            "frame": 120,
+            "object": "person",
+            "confidence": 0.756
+        },
+        {
+            "frame": 120,
+            "object": "car",
+            "confidence": 0.692
+        },
+        {
+            "frame": 120,
+            "object": "truck",
+            "confidence": 0.658
+        },
+        {
+            "frame": 120,
+            "object": "person",
+            "confidence": 0.612
+        },
+        {
+            "frame": 120,
+            "object": "person",
+            "confidence": 0.577
+        },
+        {
+            "frame": 135,
+            "object": "person",
+            "confidence": 0.831
+        },
+        {
+            "frame": 135,
+            "object": "person",
+            "confidence": 0.829
+        },
+        {
+            "frame": 135,
+            "object": "person",
+            "confidence": 0.807
+        },
+        {
+            "frame": 135,
+            "object": "person",
+            "confidence": 0.806
+        },
+        {
+            "frame": 135,
+            "object": "person",
+            "confidence": 0.792
+        },
+        {
+            "frame": 135,
+            "object": "person",
+            "confidence": 0.764
+        },
+        {
+            "frame": 135,
+            "object": "car",
+            "confidence": 0.725
+        },
+        {
+            "frame": 135,
+            "object": "person",
+            "confidence": 0.657
+        },
+        {
+            "frame": 135,
+            "object": "person",
+            "confidence": 0.621
+        },
+        {
+            "frame": 135,
+            "object": "truck",
+            "confidence": 0.6
+        },
+        {
+            "frame": 150,
+            "object": "person",
+            "confidence": 0.845
+        },
+        {
+            "frame": 150,
+            "object": "person",
+            "confidence": 0.814
+        },
+        {
+            "frame": 150,
+            "object": "person",
+            "confidence": 0.774
+        },
+        {
+            "frame": 150,
+            "object": "person",
+            "confidence": 0.736
+        },
+        {
+            "frame": 150,
+            "object": "truck",
+            "confidence": 0.716
+        },
+        {
+            "frame": 150,
+            "object": "person",
+            "confidence": 0.709
+        },
+        {
+            "frame": 150,
+            "object": "person",
+            "confidence": 0.688
+        },
+        {
+            "frame": 150,
+            "object": "car",
+            "confidence": 0.681
+        },
+        {
+            "frame": 150,
+            "object": "person",
+            "confidence": 0.522
+        },
+        {
+            "frame": 165,
+            "object": "person",
+            "confidence": 0.817
+        },
+        {
+            "frame": 165,
+            "object": "person",
+            "confidence": 0.763
+        },
+        {
+            "frame": 165,
+            "object": "person",
+            "confidence": 0.757
+        },
+        {
+            "frame": 165,
+            "object": "person",
+            "confidence": 0.743
+        },
+        {
+            "frame": 165,
+            "object": "car",
+            "confidence": 0.712
+        },
+        {
+            "frame": 165,
+            "object": "truck",
+            "confidence": 0.701
+        },
+        {
+            "frame": 165,
+            "object": "person",
+            "confidence": 0.695
+        },
+        {
+            "frame": 165,
+            "object": "person",
+            "confidence": 0.642
+        },
+        {
+            "frame": 165,
+            "object": "person",
+            "confidence": 0.563
+        },
+        {
+            "frame": 165,
+            "object": "person",
+            "confidence": 0.519
+        },
+        {
+            "frame": 180,
+            "object": "person",
+            "confidence": 0.797
+        },
+        {
+            "frame": 180,
+            "object": "person",
+            "confidence": 0.792
+        },
+        {
+            "frame": 180,
+            "object": "person",
+            "confidence": 0.79
+        },
+        {
+            "frame": 180,
+            "object": "person",
+            "confidence": 0.787
+        },
+        {
+            "frame": 180,
+            "object": "person",
+            "confidence": 0.785
+        },
+        {
+            "frame": 180,
+            "object": "person",
+            "confidence": 0.731
+        },
+        {
+            "frame": 180,
+            "object": "car",
+            "confidence": 0.722
+        },
+        {
+            "frame": 180,
+            "object": "person",
+            "confidence": 0.721
+        },
+        {
+            "frame": 180,
+            "object": "truck",
+            "confidence": 0.712
+        },
+        {
+            "frame": 195,
+            "object": "person",
+            "confidence": 0.858
+        },
+        {
+            "frame": 195,
+            "object": "person",
+            "confidence": 0.851
+        },
+        {
+            "frame": 195,
+            "object": "person",
+            "confidence": 0.835
+        },
+        {
+            "frame": 195,
+            "object": "person",
+            "confidence": 0.798
+        },
+        {
+            "frame": 195,
+            "object": "person",
+            "confidence": 0.749
+        },
+        {
+            "frame": 195,
+            "object": "person",
+            "confidence": 0.736
+        },
+        {
+            "frame": 195,
+            "object": "person",
+            "confidence": 0.73
+        },
+        {
+            "frame": 195,
+            "object": "car",
+            "confidence": 0.73
+        },
+        {
+            "frame": 195,
+            "object": "truck",
+            "confidence": 0.725
+        },
+        {
+            "frame": 210,
+            "object": "person",
+            "confidence": 0.834
+        },
+        {
+            "frame": 210,
+            "object": "person",
+            "confidence": 0.79
+        },
+        {
+            "frame": 210,
+            "object": "person",
+            "confidence": 0.782
+        },
+        {
+            "frame": 210,
+            "object": "person",
+            "confidence": 0.736
+        },
+        {
+            "frame": 210,
+            "object": "truck",
+            "confidence": 0.73
+        },
+        {
+            "frame": 210,
+            "object": "person",
+            "confidence": 0.728
+        },
+        {
+            "frame": 210,
+            "object": "car",
+            "confidence": 0.712
+        },
+        {
+            "frame": 210,
+            "object": "person",
+            "confidence": 0.41
+        },
+        {
+            "frame": 210,
+            "object": "person",
+            "confidence": 0.377
+        },
+        {
+            "frame": 225,
+            "object": "person",
+            "confidence": 0.81
+        },
+        {
+            "frame": 225,
+            "object": "person",
+            "confidence": 0.767
+        },
+        {
+            "frame": 225,
+            "object": "person",
+            "confidence": 0.761
+        },
+        {
+            "frame": 225,
+            "object": "person",
+            "confidence": 0.733
+        },
+        {
+            "frame": 225,
+            "object": "person",
+            "confidence": 0.705
+        },
+        {
+            "frame": 225,
+            "object": "car",
+            "confidence": 0.676
+        },
+        {
+            "frame": 225,
+            "object": "truck",
+            "confidence": 0.672
+        },
+        {
+            "frame": 225,
+            "object": "person",
+            "confidence": 0.668
+        },
+        {
+            "frame": 225,
+            "object": "person",
+            "confidence": 0.373
+        },
+        {
+            "frame": 240,
+            "object": "person",
+            "confidence": 0.857
+        },
+        {
+            "frame": 240,
+            "object": "person",
+            "confidence": 0.824
+        },
+        {
+            "frame": 240,
+            "object": "person",
+            "confidence": 0.819
+        },
+        {
+            "frame": 240,
+            "object": "person",
+            "confidence": 0.785
+        },
+        {
+            "frame": 240,
+            "object": "person",
+            "confidence": 0.746
+        },
+        {
+            "frame": 240,
+            "object": "person",
+            "confidence": 0.736
+        },
+        {
+            "frame": 240,
+            "object": "person",
+            "confidence": 0.707
+        },
+        {
+            "frame": 240,
+            "object": "truck",
+            "confidence": 0.677
+        },
+        {
+            "frame": 240,
+            "object": "car",
+            "confidence": 0.624
+        },
+        {
+            "frame": 255,
+            "object": "person",
+            "confidence": 0.854
+        },
+        {
+            "frame": 255,
+            "object": "person",
+            "confidence": 0.825
+        },
+        {
+            "frame": 255,
+            "object": "person",
+            "confidence": 0.824
+        },
+        {
+            "frame": 255,
+            "object": "person",
+            "confidence": 0.778
+        },
+        {
+            "frame": 255,
+            "object": "person",
+            "confidence": 0.776
+        },
+        {
+            "frame": 255,
+            "object": "person",
+            "confidence": 0.757
+        },
+        {
+            "frame": 255,
+            "object": "person",
+            "confidence": 0.698
+        },
+        {
+            "frame": 255,
+            "object": "car",
+            "confidence": 0.654
+        },
+        {
+            "frame": 255,
+            "object": "truck",
+            "confidence": 0.65
+        },
+        {
+            "frame": 270,
+            "object": "person",
+            "confidence": 0.854
+        },
+        {
+            "frame": 270,
+            "object": "person",
+            "confidence": 0.801
+        },
+        {
+            "frame": 270,
+            "object": "person",
+            "confidence": 0.786
+        },
+        {
+            "frame": 270,
+            "object": "person",
+            "confidence": 0.77
+        },
+        {
+            "frame": 270,
+            "object": "person",
+            "confidence": 0.744
+        },
+        {
+            "frame": 270,
+            "object": "person",
+            "confidence": 0.649
+        },
+        {
+            "frame": 270,
+            "object": "truck",
+            "confidence": 0.638
+        },
+        {
+            "frame": 270,
+            "object": "car",
+            "confidence": 0.636
+        },
+        {
+            "frame": 285,
+            "object": "person",
+            "confidence": 0.849
+        },
+        {
+            "frame": 285,
+            "object": "person",
+            "confidence": 0.814
+        },
+        {
+            "frame": 285,
+            "object": "person",
+            "confidence": 0.813
+        },
+        {
+            "frame": 285,
+            "object": "person",
+            "confidence": 0.787
+        },
+        {
+            "frame": 285,
+            "object": "person",
+            "confidence": 0.782
+        },
+        {
+            "frame": 285,
+            "object": "person",
+            "confidence": 0.779
+        },
+        {
+            "frame": 285,
+            "object": "truck",
+            "confidence": 0.67
+        },
+        {
+            "frame": 285,
+            "object": "person",
+            "confidence": 0.625
+        },
+        {
+            "frame": 285,
+            "object": "car",
+            "confidence": 0.599
+        },
+        {
+            "frame": 300,
+            "object": "person",
+            "confidence": 0.854
+        },
+        {
+            "frame": 300,
+            "object": "person",
+            "confidence": 0.825
+        },
+        {
+            "frame": 300,
+            "object": "person",
+            "confidence": 0.802
+        },
+        {
+            "frame": 300,
+            "object": "person",
+            "confidence": 0.787
+        },
+        {
+            "frame": 300,
+            "object": "person",
+            "confidence": 0.751
+        },
+        {
+            "frame": 300,
+            "object": "person",
+            "confidence": 0.711
+        },
+        {
+            "frame": 300,
+            "object": "truck",
+            "confidence": 0.66
+        },
+        {
+            "frame": 300,
+            "object": "car",
+            "confidence": 0.572
+        },
+        {
+            "frame": 315,
+            "object": "person",
+            "confidence": 0.891
+        },
+        {
+            "frame": 315,
+            "object": "person",
+            "confidence": 0.831
+        },
+        {
+            "frame": 315,
+            "object": "person",
+            "confidence": 0.804
+        },
+        {
+            "frame": 315,
+            "object": "person",
+            "confidence": 0.699
+        },
+        {
+            "frame": 315,
+            "object": "person",
+            "confidence": 0.687
+        },
+        {
+            "frame": 315,
+            "object": "truck",
+            "confidence": 0.655
+        },
+        {
+            "frame": 315,
+            "object": "car",
+            "confidence": 0.605
+        },
+        {
+            "frame": 315,
+            "object": "person",
+            "confidence": 0.582
+        },
+        {
+            "frame": 330,
+            "object": "person",
+            "confidence": 0.874
+        },
+        {
+            "frame": 330,
+            "object": "person",
+            "confidence": 0.872
+        },
+        {
+            "frame": 330,
+            "object": "person",
+            "confidence": 0.844
+        },
+        {
+            "frame": 330,
+            "object": "person",
+            "confidence": 0.797
+        },
+        {
+            "frame": 330,
+            "object": "person",
+            "confidence": 0.782
+        },
+        {
+            "frame": 330,
+            "object": "person",
+            "confidence": 0.746
+        },
+        {
+            "frame": 330,
+            "object": "truck",
+            "confidence": 0.662
+        },
+        {
+            "frame": 330,
+            "object": "car",
+            "confidence": 0.579
+        },
+        {
+            "frame": 345,
+            "object": "person",
+            "confidence": 0.83
+        },
+        {
+            "frame": 345,
+            "object": "person",
+            "confidence": 0.792
+        },
+        {
+            "frame": 345,
+            "object": "person",
+            "confidence": 0.77
+        },
+        {
+            "frame": 345,
+            "object": "person",
+            "confidence": 0.729
+        },
+        {
+            "frame": 345,
+            "object": "person",
+            "confidence": 0.707
+        },
+        {
+            "frame": 345,
+            "object": "truck",
+            "confidence": 0.624
+        },
+        {
+            "frame": 345,
+            "object": "car",
+            "confidence": 0.595
+        },
+        {
+            "frame": 360,
+            "object": "person",
+            "confidence": 0.82
+        },
+        {
+            "frame": 360,
+            "object": "person",
+            "confidence": 0.792
+        },
+        {
+            "frame": 360,
+            "object": "person",
+            "confidence": 0.781
+        },
+        {
+            "frame": 360,
+            "object": "person",
+            "confidence": 0.749
+        },
+        {
+            "frame": 360,
+            "object": "person",
+            "confidence": 0.713
+        },
+        {
+            "frame": 360,
+            "object": "person",
+            "confidence": 0.701
+        },
+        {
+            "frame": 360,
+            "object": "car",
+            "confidence": 0.619
+        },
+        {
+            "frame": 360,
+            "object": "truck",
+            "confidence": 0.617
+        },
+        {
+            "frame": 375,
+            "object": "person",
+            "confidence": 0.815
+        },
+        {
+            "frame": 375,
+            "object": "person",
+            "confidence": 0.789
+        },
+        {
+            "frame": 375,
+            "object": "person",
+            "confidence": 0.763
+        },
+        {
+            "frame": 375,
+            "object": "person",
+            "confidence": 0.759
+        },
+        {
+            "frame": 375,
+            "object": "truck",
+            "confidence": 0.659
+        },
+        {
+            "frame": 375,
+            "object": "car",
+            "confidence": 0.593
+        },
+        {
+            "frame": 390,
+            "object": "person",
+            "confidence": 0.833
+        },
+        {
+            "frame": 390,
+            "object": "person",
+            "confidence": 0.833
+        },
+        {
+            "frame": 390,
+            "object": "person",
+            "confidence": 0.775
+        },
+        {
+            "frame": 390,
+            "object": "truck",
+            "confidence": 0.66
+        },
+        {
+            "frame": 390,
+            "object": "person",
+            "confidence": 0.641
+        },
+        {
+            "frame": 390,
+            "object": "car",
+            "confidence": 0.565
+        },
+        {
+            "frame": 405,
+            "object": "person",
+            "confidence": 0.759
+        },
+        {
+            "frame": 405,
+            "object": "person",
+            "confidence": 0.725
+        },
+        {
+            "frame": 405,
+            "object": "car",
+            "confidence": 0.657
+        },
+        {
+            "frame": 405,
+            "object": "truck",
+            "confidence": 0.636
+        },
+        {
+            "frame": 420,
+            "object": "person",
+            "confidence": 0.845
+        },
+        {
+            "frame": 420,
+            "object": "person",
+            "confidence": 0.728
+        },
+        {
+            "frame": 420,
+            "object": "truck",
+            "confidence": 0.672
+        },
+        {
+            "frame": 420,
+            "object": "person",
+            "confidence": 0.625
+        },
+        {
+            "frame": 420,
+            "object": "car",
+            "confidence": 0.61
+        },
+        {
+            "frame": 435,
+            "object": "person",
+            "confidence": 0.792
+        },
+        {
+            "frame": 435,
+            "object": "person",
+            "confidence": 0.786
+        },
+        {
+            "frame": 435,
+            "object": "person",
+            "confidence": 0.778
+        },
+        {
+            "frame": 435,
+            "object": "truck",
+            "confidence": 0.681
+        },
+        {
+            "frame": 435,
+            "object": "car",
+            "confidence": 0.602
+        }
+    ],
+    "evidence_frames": [
+        {
+            "frame": 0,
+            "detections": [
+                {
+                    "frame": 0,
+                    "object": "person",
+                    "confidence": 0.837
+                },
+                {
+                    "frame": 0,
+                    "object": "person",
+                    "confidence": 0.832
+                },
+                {
+                    "frame": 0,
+                    "object": "person",
+                    "confidence": 0.812
+                },
+                {
+                    "frame": 0,
+                    "object": "truck",
+                    "confidence": 0.697
+                },
+                {
+                    "frame": 0,
+                    "object": "car",
+                    "confidence": 0.64
+                }
+            ]
+        },
+        {
+            "frame": 15,
+            "detections": [
+                {
+                    "frame": 15,
+                    "object": "person",
+                    "confidence": 0.878
+                },
+                {
+                    "frame": 15,
+                    "object": "person",
+                    "confidence": 0.818
+                },
+                {
+                    "frame": 15,
+                    "object": "person",
+                    "confidence": 0.75
+                },
+                {
+                    "frame": 15,
+                    "object": "person",
+                    "confidence": 0.745
+                },
+                {
+                    "frame": 15,
+                    "object": "car",
+                    "confidence": 0.684
+                },
+                {
+                    "frame": 15,
+                    "object": "truck",
+                    "confidence": 0.68
+                },
+                {
+                    "frame": 15,
+                    "object": "person",
+                    "confidence": 0.36
+                }
+            ]
+        },
+        {
+            "frame": 30,
+            "detections": [
+                {
+                    "frame": 30,
+                    "object": "person",
+                    "confidence": 0.874
+                },
+                {
+                    "frame": 30,
+                    "object": "person",
+                    "confidence": 0.78
+                },
+                {
+                    "frame": 30,
+                    "object": "person",
+                    "confidence": 0.771
+                },
+                {
+                    "frame": 30,
+                    "object": "car",
+                    "confidence": 0.687
+                },
+                {
+                    "frame": 30,
+                    "object": "truck",
+                    "confidence": 0.677
+                }
+            ]
+        }
+    ],
+    "crash_confirmed_by_ai": false
+}
